@@ -481,14 +481,21 @@
     .mtr-hero2-inner{padding-top:8px}
   }
   .mtr-band{background:#F3F7FB;border-bottom:1px solid var(--mtr-line)}
-  .mtr-band-inner{max-width:920px;margin:0 auto;padding:36px 20px 44px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .mtr-band-inner{max-width:1160px;margin:0 auto;padding:36px 20px 44px;display:grid;grid-template-columns:2fr 1fr;gap:28px}
   @media (max-width:760px){.mtr-band-inner{grid-template-columns:1fr}}
   .mtr-band h2{font-family:"Oswald",sans-serif;font-weight:400;font-size:1.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mtr-deep-ink);margin:0 0 14px}
   .mtr-soon-col{display:flex;flex-direction:column;background:#B3DDF2;padding:22px 24px}
   .mtr-soon-col h2{color:#0B1F3A}
   .mtr-soon-pair{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .mtr-soon2{display:flex;flex-direction:column;color:#0B1F3A;text-decoration:none}
-  .mtr-soon2 img{width:100%;max-width:150px;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.4);margin-bottom:12px}
+  .mtr-cov{height:220px;display:flex;align-items:flex-end;margin-bottom:12px}
+  .mtr-soon2 img{max-width:100%;max-height:220px;width:auto;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+  .mtr-out-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:16px}
+  .mtr-journal .mtr-out-grid .mtr-when{color:#2E5563}
+  @media (min-width:761px){.mtr-nudge{padding-left:20px}}
+  .mtr-journal .mtr-soon2 h3{font-size:1.15rem;margin:0 0 6px}
+  .mtr-journal .mtr-soon2 p{font-size:.88rem}
+  @media (max-width:760px){.mtr-out-grid{grid-template-columns:1fr 1fr}.mtr-cov{height:180px}.mtr-soon2 img{max-height:180px}}
   .mtr-soon2 h3{font-family:"Fraunces",Georgia,serif;font-size:1.15rem;margin:0 0 6px}
   .mtr-soon2 p{font-size:.88rem;line-height:1.45;color:#1d2b3f;margin:0}
   .mtr-soon2 .mtr-when{font-family:"IBM Plex Mono",monospace;color:#B0182A;font-size:.72rem;letter-spacing:.1em;margin-top:10px;text-transform:uppercase}
@@ -586,11 +593,25 @@
     <div class="mtr-journal" id="out-now">
       <div class="mtr-journal-hd"><h2>Out Now, Receive by Christmas</h2></div>
       <h3>Three great gifts for Christmas</h3>
-      <p>Jugi Bugi Goes Outside, a snowy Christmas picture book for ages 3 to 7, plus two coloring books: The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi, and Discovery of the Multiverse.</p>
-      <div class="mtr-shelf">
-        <a href="jugi-bugi-goes-outside.html"><img src="jugi-bugi-goes-outside-cover.jpg" alt="Jugi Bugi Goes Outside" loading="lazy"></a>
-        <a href="tinky-binky.html"><img src="tinky-binky-coloring-book-cover.jpg" alt="The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi" loading="lazy"></a>
-        <a href="discovery-of-the-multiverse-coloring-book.html"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="Discovery of the Multiverse coloring book" loading="lazy"></a>
+      <div class="mtr-out-grid">
+        <a class="mtr-soon2" href="jugi-bugi-goes-outside.html">
+          <div class="mtr-cov"><img src="jugi-bugi-goes-outside-cover.jpg" alt="Jugi Bugi Goes Outside picture book cover" loading="lazy"></div>
+          <h3>Jugi Bugi Goes Outside</h3>
+          <p>A snowy Christmas picture book for ages 3 to 7.</p>
+          <div class="mtr-when">Paperback $9.99</div>
+        </a>
+        <a class="mtr-soon2 mtr-nudge" href="tinky-binky.html">
+          <div class="mtr-cov"><img src="tinky-binky-coloring-book-cover.jpg" alt="The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi coloring book cover" loading="lazy"></div>
+          <h3>The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi</h3>
+          <p>Three cats, one busy house. A 50-page coloring book for kids and adults.</p>
+          <div class="mtr-when">Paperback $12.99</div>
+        </a>
+        <a class="mtr-soon2" href="discovery-of-the-multiverse-coloring-book.html">
+          <div class="mtr-cov"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="Discovery of the Multiverse coloring book cover" loading="lazy"></div>
+          <h3>Discovery of the Multiverse</h3>
+          <p>A 40-design quantum physics coloring book.</p>
+          <div class="mtr-when">Paperback $12.99</div>
+        </a>
       </div>
       <div class="mtr-buy-row" style="margin-top:16px"><button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/out-now.html" data-share-text="Out now, receive by Christmas: three great gifts from Ma&#x27;Moo Worldwide Publications" data-share-title="Share these books">Share</button></div>
     </div>
@@ -598,13 +619,13 @@
       <h2>Coming Soon</h2>
       <div class="mtr-soon-pair">
         <a class="mtr-soon2" href="the-break.html">
-          <img src="the-break-cover.jpg" alt="The Break, A Same Block Novel, Book One by Ma'Moo T. Redman" width="140" height="209" loading="lazy">
+          <div class="mtr-cov"><img src="the-break-cover.jpg" alt="The Break, A Same Block Novel, Book One by Ma'Moo T. Redman" width="140" height="209" loading="lazy"></div>
           <h3>The Break</h3>
           <p>A Same Block Novel, Book One. The music gave him everything. The block took it back.</p>
           <div class="mtr-when">Release date to be announced</div>
         </a>
         <a class="mtr-soon2" href="enter-earth.html">
-          <img src="enter-earth-expanded-cover.jpg" alt="Enter Earth, Book One, Expanded Edition by Ma'Moo T. Redman" width="140" height="209" loading="lazy">
+          <div class="mtr-cov"><img src="enter-earth-expanded-cover.jpg" alt="Enter Earth, Book One, Expanded Edition by Ma'Moo T. Redman" width="140" height="209" loading="lazy"></div>
           <h3>Enter Earth</h3>
           <p>Book One, Expanded Edition, with over twenty new chapters. The full story of the search for Noah's Ark, and the world found beneath it.</p>
           <div class="mtr-when">Release date to be announced</div>
