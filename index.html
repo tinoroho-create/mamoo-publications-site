@@ -23,7 +23,7 @@
 <link rel="alternate" type="application/rss+xml" title="The Manchurian Voter Podcast" href="https://anchor.fm/s/11916d4f0/podcast/rss">
 <link rel="alternate" type="application/rss+xml" title="The Quiet Creep Podcast" href="https://anchor.fm/s/119aecc74/podcast/rss">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560;9..144,600&family=Oswald:wght@400;500&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;0,9..144,600;0,9..144,700;1,9..144,700&family=Oswald:wght@400;500&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --mtr-paper:#FFFFFF;
@@ -446,18 +446,29 @@
     .mtr-book .mtr-steps-label,.mtr-detail-info .mtr-steps-label,.mtr-also .mtr-by-line{font-size:.78rem;}
     a.mtr-nav-title{display:inline-flex;align-items:center;min-height:44px;}
   }
-  /* Home hero: new releases banner with author photo */
-  .mtr-hero2{position:relative;margin-top:20px;background:#0B1F3A;color:#fff;overflow:hidden;min-height:460px}
-  .mtr-hero2-photo{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;object-position:50% 18%;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%);mask-image:linear-gradient(90deg,transparent 0%,#000 38%)}
+  /* Home header: book logo and wordmark, links centered underneath */
+  .mtr-nav2{max-width:none;padding:0;display:block;border-bottom:1px solid var(--mtr-line)}
+  .mtr-brand-row{background:#16150F}
+  .mtr-brand{display:flex;align-items:center;justify-content:center;gap:22px;max-width:1160px;margin:0 auto;padding:16px 20px;text-decoration:none;color:#EFE9DA}
+  .mtr-brand img{height:68px;width:auto;display:block}
+  .mtr-brand-word{display:flex;flex-direction:column;align-items:center;font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.05}
+  .mtr-bw1{font-size:clamp(1.35rem,2.8vw,2.1rem);color:#EFE9DA;font-style:normal;white-space:nowrap}
+  .mtr-bw1 em{font-style:italic;color:#D2A45C}
+  .mtr-bw2{font-size:clamp(.62rem,1vw,.82rem);color:#D2A45C;letter-spacing:.5em;text-transform:uppercase;margin-top:.55em;padding-left:.5em;font-weight:600}
+  .mtr-nav2 .mtr-nav-links{justify-content:center;border-top:1px solid var(--mtr-line);padding:14px 20px;gap:10px 44px;font-size:1.02rem;font-weight:600}
+  .mtr-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* Home hero: centered carousel over the bookstore photo */
+  .mtr-hero2{position:relative;margin-top:0;background:#0B1F3A url("hero-bookstore.jpg") center 60%/cover no-repeat;color:#fff;overflow:hidden;min-height:460px}
+  .mtr-hero2::before{content:"";position:absolute;inset:0;background:rgba(11,31,58,.62)}
+  .mtr-hero2-inner{z-index:1}
   .mtr-hero2-inner{position:relative;max-width:920px;margin:0 auto;padding:44px 20px 52px}
-  .mtr-hero2 .mtr-logo-mark{margin:0 0 30px}
-  .mtr-hero2 .mtr-logo-mark img{width:clamp(240px,38vw,380px);margin:0}
-  .mtr-hero2 h2{font-family:"Oswald",sans-serif;font-weight:400;font-size:clamp(2.4rem,6vw,3.4rem);letter-spacing:.04em;margin:0;line-height:1.05;text-transform:uppercase}
+  .mtr-hero2-inner{text-align:center}
+      .mtr-hero2 h2{font-family:"Oswald",sans-serif;font-weight:400;font-size:clamp(2.4rem,6vw,3.4rem);letter-spacing:.04em;margin:0;line-height:1.05;text-transform:uppercase}
   .mtr-hero2 h2 .g{color:#E7C387}.mtr-hero2 h2 .bar{color:#56627a;margin:0 .15em}
   .mtr-hero2 ul{list-style:none;padding:0;margin:20px 0 0;font-size:1.05rem;line-height:1.9;max-width:30em}
   .mtr-hero2 li a{color:#E7C387;text-decoration:none}.mtr-hero2 li a:hover{text-decoration:underline}
-  .mtr-car{margin-top:22px;max-width:430px}
+  .mtr-car{margin:22px auto 0;max-width:560px}
+  .mtr-car-stage{z-index:2}
   .mtr-car-stage{position:relative;height:250px}
   .mtr-car-item{position:absolute;left:50%;top:50%;width:150px;transition:transform .6s ease,opacity .6s ease;opacity:0;pointer-events:none}
   .mtr-car-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
@@ -475,10 +486,14 @@
   @media (max-width:760px){.mtr-car{margin-left:auto;margin-right:auto}.mtr-car-item{width:128px}.mtr-car-stage{height:215px}.mtr-car-item[data-pos="2"],.mtr-car-item[data-pos="-2"]{opacity:0}}
   @media (prefers-reduced-motion:reduce){.mtr-car-item{transition:none}}
   .mtr-hero2-btn{display:inline-block;margin-top:24px;background:#E7C387;color:#0B1F3A;font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:12px 18px;text-decoration:none}
-  .mtr-hero2-tag{color:#DCD5C4;max-width:30em;margin:18px 0 0;font-size:1rem}
+  .mtr-hero2-tag{color:#DCD5C4;max-width:30em;margin:18px auto 0;font-size:1rem}
   @media (max-width:760px){
-    .mtr-hero2-photo{position:relative;width:100%;height:auto;aspect-ratio:4/3;-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 30%);mask-image:linear-gradient(0deg,transparent 0%,#000 30%);display:block}
-    .mtr-hero2-inner{padding-top:8px}
+    .mtr-hero2-inner{padding-top:28px}
+    .mtr-brand{gap:10px;padding:12px 14px}
+    .mtr-brand img{height:42px}
+    .mtr-bw1{font-size:1.12rem}
+    .mtr-bw2{font-size:.56rem;letter-spacing:.4em}
+    .mtr-nav2 .mtr-nav-links{gap:0 4px;padding:6px 10px;font-size:.95rem}
   }
   .mtr-band{background:#F3F7FB;border-bottom:1px solid var(--mtr-line)}
   .mtr-band-inner{max-width:1160px;margin:0 auto;padding:36px 20px 44px;display:grid;grid-template-columns:2fr 1fr;gap:28px}
@@ -552,8 +567,8 @@
 </head>
 <body>
 
-<nav class="mtr-nav">
-  <a class="mtr-nav-title" href="index.html" style="text-decoration:none">Ma'Moo Worldwide Publications</a>
+<nav class="mtr-nav mtr-nav2">
+  <div class="mtr-brand-row"><a class="mtr-brand" href="index.html"><img src="mwp-book-logo.png" alt="" width="720" height="208"><span class="mtr-brand-word"><span class="mtr-bw1">Ma'Moo <em>Worldwide</em></span><span class="mtr-bw2">Publications</span></span></a></div>
   <span class="mtr-nav-links">
     <a href="fiction.html">Fiction</a>
     <a href="wellness.html">Wellness</a>
@@ -565,9 +580,8 @@
 </nav>
 
 <header class="mtr-hero2">
-  <img class="mtr-hero2-photo" src="author-bookstore.jpg" alt="Author Ma'Moo T. Redman in a bookstore" width="1200" height="1607">
+  <h1 class="mtr-visually-hidden">Ma'Moo Worldwide Publications</h1>
   <div class="mtr-hero2-inner">
-    <h1 class="mtr-wordmark mtr-logo-mark"><img src="mwp-logo.svg" alt="Ma'Moo Worldwide Publications" width="560" height="98"></h1>
     <h2><span class="g">New</span><span class="bar">|</span>Releases</h2>
     <div class="mtr-car" aria-roledescription="carousel" aria-label="Published books">
       <div class="mtr-car-stage">
