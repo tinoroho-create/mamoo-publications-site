@@ -69,10 +69,32 @@
 .mtr-nav-links a{text-decoration:none;color:inherit;}
 .mtr-nav-links a:hover{text-decoration:underline;}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&family=Source+Sans+3:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Site header: book logo and wordmark centered, links centered underneath */
+nav.mtr-nav2{max-width:none;margin:0;padding:0;display:block;border-bottom:1px solid #C6D4E4;background:#fff;font-family:"Source Sans 3",system-ui,sans-serif}
+nav.mtr-nav2 .mtr-brand{display:flex;align-items:center;justify-content:center;gap:22px;max-width:1160px;margin:0 auto;padding:16px 20px;text-decoration:none;color:#16150F}
+nav.mtr-nav2 .mtr-brand img{height:68px;width:auto;display:block}
+nav.mtr-nav2 .mtr-brand-word{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(1.3rem,3vw,2.3rem);line-height:1.1;color:#16150F;white-space:nowrap;letter-spacing:.01em;text-transform:none}
+nav.mtr-nav2 .mtr-brand-word em{font-style:italic;color:#D2A45C}
+nav.mtr-nav2 .mtr-nav-links{display:flex;flex-wrap:wrap;justify-content:center;max-width:none;border-top:1px solid #C6D4E4;padding:14px 20px;gap:10px 44px;font-size:1.02rem;font-weight:600}
+nav.mtr-nav2 .mtr-nav-links a{color:#0B1F3A;text-decoration:none}
+nav.mtr-nav2 .mtr-nav-links a:hover{color:#A50D25}
+body{flex-direction:column;justify-content:flex-start;padding:0}
+nav.mtr-nav2{align-self:stretch;width:100%}
+.wrap{margin:auto;padding:24px}
+@media (max-width:760px){
+  nav.mtr-nav2 .mtr-brand{gap:10px;padding:12px 14px}
+  nav.mtr-nav2 .mtr-brand img{height:42px}
+  nav.mtr-nav2 .mtr-brand-word{font-size:1.02rem;white-space:normal}
+  nav.mtr-nav2 .mtr-nav-links{gap:0 4px;padding:6px 10px;font-size:.95rem}
+  nav.mtr-nav2 .mtr-nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;white-space:nowrap}
+}
+</style>
 </head>
 <body>
-<nav class="mtr-nav">
-  <a class="mtr-nav-title" href="/index.html" style="text-decoration:none">Ma'Moo Worldwide Publications</a>
+<nav class="mtr-nav mtr-nav2">
+  <div class="mtr-brand-row"><a class="mtr-brand" href="/index.html"><img src="/mwp-book-logo.png" alt="" width="720" height="208"><span class="mtr-brand-word">Ma'Moo <em>Worldwide</em> Publications</span></a></div>
   <span class="mtr-nav-links">
     <a href="/fiction.html">Fiction</a>
     <a href="/wellness.html">Wellness</a>
