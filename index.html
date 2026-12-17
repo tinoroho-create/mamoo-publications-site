@@ -844,6 +844,47 @@
 
 <div class="mtr-pub-wrap">
 
+<section class="mtr-section" id="pick-your-books" aria-labelledby="mtr-pick-heading">
+  <div class="mtr-section-head">
+    <div class="mtr-eyebrow">Shop several at once</div>
+    <h2 id="mtr-pick-heading">Pick your books</h2>
+  </div>
+  <p>Tick the books you want and check out with all of them at once on Lulu, our print partner.</p>
+  <form class="mtr-pick" id="mtr-pick-form" onsubmit="return false">
+    <div class="mtr-pick-grid">
+      <label class="mtr-pick-item"><input type="checkbox" value="ae8f0797-b344-480d-ba06-b7aad45fa1d5"><img src="jugi-bugi-goes-outside-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside</strong><em>Picture book · $9.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="cab865f9-1f0b-4ebf-a0dd-751435d29a7d"><img src="jugi-bugis-first-holiday-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi&#x27;s First Holiday</strong><em>Picture book · $9.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="848a20b9-7432-479c-a733-72ab077700f7"><img src="jugi-bugi-goes-outside-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside: The Coloring Book</strong><em>Coloring book · $9.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="b760d303-7839-46c5-9760-637a8b127b72"><img src="tinky-binky-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi</strong><em>Coloring book · $12.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="55cff6ab-a748-460e-b2ad-32ca25aa0773"><img src="so-fresh-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>So Fresh</strong><em>Coloring book · $12.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="1423ef47-8b4a-4cf9-89ad-6d5df07c6dd5"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Discovery of the Multiverse</strong><em>Coloring book · $12.99</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="6b819366-8085-4c3e-b233-a2270dfb0843"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>2027 Vision Board Clip Art Book</strong><em>Activity book · $17.99</em></span></label>
+    </div>
+    <div class="mtr-buy-row">
+      <button type="button" class="mtr-buy mtr-book-c mtr-pick-go" id="mtr-pick-go" disabled>Check out selected on Lulu <span class="mtr-arrow">&rarr;</span></button>
+      <button type="button" class="mtr-free" id="mtr-pick-all">Select all</button>
+      <a class="mtr-free" href="https://www.amazon.com/author/mamootredman" target="_blank" rel="noopener">See all my books on Amazon <span class="mtr-arrow">&rarr;</span></a>
+    </div>
+    <p class="mtr-pick-note">Paperbacks, printed and shipped by Lulu. Prices are before shipping and tax. Prefer Amazon? Use See all my books on Amazon, or the Buy on Amazon button on each book.</p>
+  </form>
+</section>
+<script>
+(function(){
+  var form=document.getElementById('mtr-pick-form'); if(!form) return;
+  var go=document.getElementById('mtr-pick-go'), all=document.getElementById('mtr-pick-all');
+  var boxes=form.querySelectorAll('input[type=checkbox]');
+  function picked(){return Array.prototype.filter.call(boxes,function(b){return b.checked;});}
+  function update(){var n=picked().length; go.disabled=!n; go.firstChild.nodeValue=n?'Check out '+n+(n>1?' books':' book')+' on Lulu ':'Check out selected on Lulu ';}
+  form.addEventListener('change',update);
+  all.addEventListener('click',function(){var on=picked().length<boxes.length; boxes.forEach(function(b){b.checked=on;}); all.textContent=on?'Clear all':'Select all'; update();});
+  go.addEventListener('click',function(){
+    var p=picked(); if(!p.length) return;
+    var q=p.map(function(b){return 'items='+encodeURIComponent(b.value);}).join('&');
+    window.open('https://svc.lulu.com/?'+q,'_blank','noopener');
+  });
+})();
+</script>
+
 <section class="mtr-section" aria-labelledby="mtr-coloring-heading">
   <div class="mtr-section-head">
     <a href="coloration.html" style="display:inline-block;margin-bottom:14px"><img src="worldwide-coloration-logo.png" alt="Worldwide Coloration" width="800" height="257" loading="lazy" style="width:min(260px,65vw);height:auto;display:block"></a>
@@ -851,7 +892,7 @@
     <h2 id="mtr-coloring-heading">New releases from Worldwide Coloration</h2>
   </div>
   <p class="mtr-pitch" style="max-width:62ch;margin:-12px 0 14px;color:var(--mtr-ink-soft)">Coloring books from Ma'Moo Worldwide Publications, printed on demand and shipped to your door.</p>
-  <div class="mtr-buy-row" style="margin:0 0 28px"><a class="mtr-free" href="https://www.lulu.com/spotlight/worldwide-coloration" target="_blank" rel="noopener">All our books on Lulu <span class="mtr-arrow">&rarr;</span></a></div>
+  <div class="mtr-buy-row" style="margin:0 0 28px"><a class="mtr-free" href="https://www.lulu.com/spotlight/worldwide-coloration" target="_blank" rel="noopener">All our books on Lulu <span class="mtr-arrow">&rarr;</span></a><a class="mtr-free" href="https://www.amazon.com/author/mamootredman" target="_blank" rel="noopener">See all my books on Amazon <span class="mtr-arrow">&rarr;</span></a></div>
   <div class="mtr-books">
 
     <article class="mtr-book">
@@ -1036,46 +1077,6 @@
     </article>
   </div>
 </section>
-
-<section class="mtr-section" id="pick-your-books" aria-labelledby="mtr-pick-heading">
-  <div class="mtr-section-head">
-    <div class="mtr-eyebrow">Shop several at once</div>
-    <h2 id="mtr-pick-heading">Pick your books</h2>
-  </div>
-  <p>Tick the books you want and check out with all of them at once on Lulu, our print partner.</p>
-  <form class="mtr-pick" id="mtr-pick-form" onsubmit="return false">
-    <div class="mtr-pick-grid">
-      <label class="mtr-pick-item"><input type="checkbox" value="ae8f0797-b344-480d-ba06-b7aad45fa1d5"><img src="jugi-bugi-goes-outside-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside</strong><em>Picture book · $9.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="cab865f9-1f0b-4ebf-a0dd-751435d29a7d"><img src="jugi-bugis-first-holiday-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi&#x27;s First Holiday</strong><em>Picture book · $9.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="848a20b9-7432-479c-a733-72ab077700f7"><img src="jugi-bugi-goes-outside-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside: The Coloring Book</strong><em>Coloring book · $9.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="b760d303-7839-46c5-9760-637a8b127b72"><img src="tinky-binky-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi</strong><em>Coloring book · $12.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="55cff6ab-a748-460e-b2ad-32ca25aa0773"><img src="so-fresh-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>So Fresh</strong><em>Coloring book · $12.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="1423ef47-8b4a-4cf9-89ad-6d5df07c6dd5"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Discovery of the Multiverse</strong><em>Coloring book · $12.99</em></span></label>
-      <label class="mtr-pick-item"><input type="checkbox" value="6b819366-8085-4c3e-b233-a2270dfb0843"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>2027 Vision Board Clip Art Book</strong><em>Activity book · $17.99</em></span></label>
-    </div>
-    <div class="mtr-buy-row">
-      <button type="button" class="mtr-buy mtr-book-c mtr-pick-go" id="mtr-pick-go" disabled>Check out selected on Lulu <span class="mtr-arrow">&rarr;</span></button>
-      <button type="button" class="mtr-free" id="mtr-pick-all">Select all</button>
-    </div>
-    <p class="mtr-pick-note">Paperbacks, printed and shipped by Lulu. Prices are before shipping and tax. Prefer Amazon? Use the Buy on Amazon button on each book.</p>
-  </form>
-</section>
-<script>
-(function(){
-  var form=document.getElementById('mtr-pick-form'); if(!form) return;
-  var go=document.getElementById('mtr-pick-go'), all=document.getElementById('mtr-pick-all');
-  var boxes=form.querySelectorAll('input[type=checkbox]');
-  function picked(){return Array.prototype.filter.call(boxes,function(b){return b.checked;});}
-  function update(){var n=picked().length; go.disabled=!n; go.firstChild.nodeValue=n?'Check out '+n+(n>1?' books':' book')+' on Lulu ':'Check out selected on Lulu ';}
-  form.addEventListener('change',update);
-  all.addEventListener('click',function(){var on=picked().length<boxes.length; boxes.forEach(function(b){b.checked=on;}); all.textContent=on?'Clear all':'Select all'; update();});
-  go.addEventListener('click',function(){
-    var p=picked(); if(!p.length) return;
-    var q=p.map(function(b){return 'items='+encodeURIComponent(b.value);}).join('&');
-    window.open('https://svc.lulu.com/?'+q,'_blank','noopener');
-  });
-})();
-</script>
 
 <section class="mtr-section" aria-labelledby="mtr-upcoming-heading">
   <div class="mtr-section-head">
