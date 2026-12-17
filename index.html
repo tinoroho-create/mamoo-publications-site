@@ -513,6 +513,9 @@
   @media (min-width:761px) and (max-width:1099px){.mtr-out-grid{grid-template-columns:repeat(3,1fr)}}
   @media (min-width:1100px){.mtr-out-grid{grid-template-columns:repeat(5,1fr);gap:18px}}
   .mtr-journal .mtr-out-grid .mtr-when{color:#2E5563}
+  .mtr-out-grid .mtr-soon2{text-align:center}.mtr-out-grid .mtr-cov{justify-content:center}
+  @media (min-width:761px){.mtr-out-grid .mtr-soon2:last-child:nth-child(3n+1){grid-column:2}}
+  @media (max-width:760px){.mtr-out-grid .mtr-soon2:last-child:nth-child(2n+1){grid-column:1 / span 2;max-width:50%;margin:0 auto}}
   /* Out Now wide, Coming Soon as a narrow vertical strip on the right */
   @media (min-width:761px){
     .mtr-band-inner{grid-template-columns:minmax(0,1fr) 270px}
