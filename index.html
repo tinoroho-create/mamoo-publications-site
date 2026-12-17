@@ -664,6 +664,17 @@
  ]
 }
 </script>
+<style id="mtr-pick-css">
+  .mtr-pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:0 0 18px;}
+  .mtr-pick-item{display:flex;align-items:center;gap:12px;border:1px solid var(--mtr-line);background:var(--mtr-paper-raised);border-radius:6px;padding:10px 12px;cursor:pointer;}
+  .mtr-pick-item:has(input:checked){border-color:var(--mtr-deep-ink);box-shadow:0 0 0 1px var(--mtr-deep-ink);}
+  .mtr-pick-item input{width:20px;height:20px;flex:none;accent-color:#C8102E;}
+  .mtr-pick-item img{width:40px;height:54px;object-fit:cover;border-radius:2px;flex:none;}
+  .mtr-pick-item span{display:flex;flex-direction:column;line-height:1.25;}
+  .mtr-pick-item em{font-style:normal;font-size:.8rem;opacity:.7;margin-top:2px;}
+  .mtr-pick-go[disabled]{opacity:.45;cursor:not-allowed;}
+  .mtr-pick-note{font-size:.88rem;opacity:.75;margin-top:10px;max-width:62ch;}
+</style>
 <style id="mwp-dark-header">.mtr-brand-row{background:linear-gradient(rgba(11,31,58,.68),rgba(11,31,58,.68)),#0B1F3A url("hero-bookstore.jpg") center 18%/cover no-repeat!important}.mtr-brand,.mtr-brand-word{color:#FFFFFF!important}.mtr-brand-word em{color:#D2A45C!important}</style>
 </head>
 <body>
@@ -852,6 +863,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Picture Book</span><span class="mtr-tag">Ages 3 to 7</span><span class="mtr-tag">Paperback</span><span class="mtr-tag">Ebook</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HV3HLHJ2" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">&rarr;</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HV3HLHJ2&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=ae8f0797-b344-480d-ba06-b7aad45fa1d5" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="jugi-bugi-goes-outside.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/jugi-bugi-goes-outside.html" data-share-text="Check out Jugi Bugi Goes Outside, a Christmas picture book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -867,6 +879,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Coloring Book</span><span class="mtr-tag">Christmas</span><span class="mtr-tag">Paperback</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HVQ38V9X" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">&rarr;</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HVQ38V9X&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=848a20b9-7432-479c-a733-72ab077700f7" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="jugi-bugi-goes-outside-coloring-book.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/jugi-bugi-goes-outside-coloring-book.html" data-share-text="Check out Jugi Bugi Goes Outside: The Coloring Book, a Christmas coloring book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -882,6 +895,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Coloring Book</span><span class="mtr-tag">Hip Hop</span><span class="mtr-tag">Paperback</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HS8C5CQW" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">→</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HS8C5CQW&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=55cff6ab-a748-460e-b2ad-32ca25aa0773" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="so-fresh.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/so-fresh.html" data-share-text="Check out So Fresh, a hip-hop mystery coloring book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -897,6 +911,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Coloring Book</span><span class="mtr-tag">Cats</span><span class="mtr-tag">Paperback</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HS877TLZ" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">→</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HS877TLZ&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=b760d303-7839-46c5-9760-637a8b127b72" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="tinky-binky.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/tinky-binky.html" data-share-text="Check out The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi, a cat coloring book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -912,6 +927,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Picture Book</span><span class="mtr-tag">Ages 3 to 5</span><span class="mtr-tag">Paperback</span><span class="mtr-tag">Ebook</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HSSXLSPX" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">&rarr;</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HSSXLSPX&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=cab865f9-1f0b-4ebf-a0dd-751435d29a7d" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="jugi-bugis-first-holiday.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/jugi-bugis-first-holiday.html" data-share-text="Check out Jugi Bugi&#x27;s First Holiday, a Thanksgiving picture book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -927,6 +943,7 @@
       <div class="mtr-tags"><span class="mtr-tag">Coloring Book</span><span class="mtr-tag">Quantum Physics</span><span class="mtr-tag">Paperback</span></div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="https://www.amazon.com/dp/B0HT14T146" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">→</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HT14T146&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add to Amazon cart</a>
         <a class="mtr-free" href="https://svc.lulu.com/?items=1423ef47-8b4a-4cf9-89ad-6d5df07c6dd5" target="_blank" rel="noopener">Buy on Lulu</a>
         <a class="mtr-free" href="discovery-of-the-multiverse-coloring-book.html">See inside</a>
         <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/discovery-of-the-multiverse-coloring-book.html" data-share-text="Check out Discovery of the Multiverse, a quantum physics coloring book from Worldwide Coloration" data-share-title="Share this book">Share</button>
@@ -1019,12 +1036,54 @@
       </div>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-b" href="https://www.amazon.com/dp/B0HJXT6XZ3" target="_blank" rel="noopener">Buy on Amazon <span class="mtr-arrow">→</span></a>
+        <a class="mtr-free mtr-cart" href="https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=B0HJY655BC&amp;Quantity.1=1" target="_blank" rel="noopener" title="Adds this book to your Amazon cart, so you can keep shopping here and check out once">Add paperback to Amazon cart</a>
         <a class="mtr-free" href="the-manchurian-voter.html">Book details</a>
         <a class="mtr-free" href="podcast/index.html">Podcast</a>
       </div>
     </article>
   </div>
 </section>
+
+<section class="mtr-section" id="pick-your-books" aria-labelledby="mtr-pick-heading">
+  <div class="mtr-section-head">
+    <div class="mtr-eyebrow">Shop several at once</div>
+    <h2 id="mtr-pick-heading">Pick your books</h2>
+  </div>
+  <p>Tick the books you want and send them all to your Amazon cart in one click. Then check out once on Amazon.</p>
+  <form class="mtr-pick" id="mtr-pick-form" onsubmit="return false">
+    <div class="mtr-pick-grid">
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HV3HLHJ2"><img src="jugi-bugi-goes-outside-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside</strong><em>Picture book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HSSXLSPX"><img src="jugi-bugis-first-holiday-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi&#x27;s First Holiday</strong><em>Picture book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HVQ38V9X"><img src="jugi-bugi-goes-outside-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Jugi Bugi Goes Outside: The Coloring Book</strong><em>Coloring book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HS877TLZ"><img src="tinky-binky-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi</strong><em>Coloring book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HS8C5CQW"><img src="so-fresh-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>So Fresh</strong><em>Coloring book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HT14T146"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>Discovery of the Multiverse</strong><em>Coloring book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HW6TDY7G"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>2027 Vision Board Clip Art Book</strong><em>Activity book</em></span></label>
+      <label class="mtr-pick-item"><input type="checkbox" value="B0HJY655BC"><img src="manchurian-voter-cover.jpg" alt="" width="48" height="64" loading="lazy"><span><strong>The Manchurian Voter</strong><em>Self-help, paperback</em></span></label>
+    </div>
+    <div class="mtr-buy-row">
+      <button type="button" class="mtr-buy mtr-book-c mtr-pick-go" id="mtr-pick-go" disabled>Add selected to Amazon cart <span class="mtr-arrow">&rarr;</span></button>
+      <button type="button" class="mtr-free" id="mtr-pick-all">Select all</button>
+    </div>
+    <p class="mtr-pick-note">Paperback editions. Amazon asks you to confirm before the books go into your cart. Kindle books can't be added to a cart, so buy those from each book's page. Prefer Lulu? See <a href="https://www.lulu.com/spotlight/worldwide-coloration" target="_blank" rel="noopener">our Lulu author page</a>.</p>
+  </form>
+</section>
+<script>
+(function(){
+  var form=document.getElementById('mtr-pick-form'); if(!form) return;
+  var go=document.getElementById('mtr-pick-go'), all=document.getElementById('mtr-pick-all');
+  var boxes=form.querySelectorAll('input[type=checkbox]');
+  function picked(){return Array.prototype.filter.call(boxes,function(b){return b.checked;});}
+  function update(){var n=picked().length; go.disabled=!n; go.firstChild.nodeValue=n?'Add '+n+' to Amazon cart ':'Add selected to Amazon cart ';}
+  form.addEventListener('change',update);
+  all.addEventListener('click',function(){var on=picked().length<boxes.length; boxes.forEach(function(b){b.checked=on;}); all.textContent=on?'Clear all':'Select all'; update();});
+  go.addEventListener('click',function(){
+    var p=picked(); if(!p.length) return;
+    var q=p.map(function(b,i){return 'ASIN.'+(i+1)+'='+b.value+'&Quantity.'+(i+1)+'=1';}).join('&');
+    window.open('https://www.amazon.com/gp/aws/cart/add.html?'+q,'_blank','noopener');
+  });
+})();
+</script>
 
 <section class="mtr-section" aria-labelledby="mtr-upcoming-heading">
   <div class="mtr-section-head">
