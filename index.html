@@ -541,6 +541,21 @@
   .mtr-soon p{font-size:.95rem;line-height:1.5;color:#d9deea;margin:0}
   .mtr-soon .mtr-when{font-family:"IBM Plex Mono",monospace;color:#E7C387;font-size:.78rem;letter-spacing:.1em;margin-top:12px;text-transform:uppercase}
   .mtr-journal{background:#fff;padding:22px 24px;border:1px solid var(--mtr-line)}
+  /* Out Now on Kindle: instant ebooks above the Out Now grid */
+  .mtr-left-col{display:flex;flex-direction:column;gap:22px;min-width:0}
+  .mtr-ebooks{background:#0B1F3A;color:#fff;padding:22px 24px;border-top:4px solid #E0B866}
+  .mtr-ebooks .mtr-journal-hd h2{color:#fff}
+  .mtr-ebooks h3.mtr-eb-sub{font-family:"Fraunces",Georgia,serif;font-size:1.15rem;font-weight:400;font-style:italic;color:#E0B866;margin:6px 0 4px}
+  .mtr-ebooks .mtr-eb-note{font-size:.9rem;line-height:1.45;color:#d8e2ee;margin:0 0 16px}
+  .mtr-eb-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+  .mtr-eb{display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff;text-decoration:none}
+  .mtr-eb .mtr-eb-cov{height:150px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px}
+  .mtr-eb img{max-width:100%;max-height:150px;width:auto;height:auto;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+  .mtr-eb h4{font-family:"Fraunces",Georgia,serif;font-size:.95rem;line-height:1.25;margin:0 0 6px;color:#fff}
+  .mtr-eb .mtr-eb-price{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#E0B866;margin-top:auto}
+  .mtr-eb:hover h4{text-decoration:underline}
+  @media (max-width:1099px){.mtr-eb-grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:760px){.mtr-eb .mtr-eb-cov{height:130px}.mtr-eb img{max-height:130px}}
   .mtr-journal-hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
   .mtr-journal-hd h2{margin:0}
   .mtr-journal-date{font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mtr-ink-soft)}
@@ -773,15 +788,89 @@
 
 <section class="mtr-band" aria-label="Out now and coming soon">
   <div class="mtr-band-inner">
+    <div class="mtr-left-col">
+    <div class="mtr-ebooks" id="out-now-ebooks">
+      <div class="mtr-journal-hd"><h2>Out Now on Kindle</h2></div>
+      <h3 class="mtr-eb-sub">Read it tonight, no shipping wait</h3>
+      <p class="mtr-eb-note">These ebooks arrive in minutes on any Kindle or the free Kindle app for phone, tablet and computer.</p>
+      <div class="mtr-eb-grid">
+          <a class="mtr-eb" href="https://www.amazon.com/dp/B0HWGCDKLV" target="_blank" rel="noopener">
+            <div class="mtr-eb-cov"><img src="the-innkeepers-kid-cover.jpg?v=3" alt="The Innkeeper&#x27;s Kid cover" loading="lazy"></div>
+            <h4>The Innkeeper&#x27;s Kid</h4>
+            <div class="mtr-eb-price">Kindle $4.99</div>
+          </a>
+          <a class="mtr-eb" href="https://www.amazon.com/dp/B0HWYZ1FLH" target="_blank" rel="noopener">
+            <div class="mtr-eb-cov"><img src="the-boy-in-the-temple-cover.jpg" alt="The Boy in the Temple cover" loading="lazy"></div>
+            <h4>The Boy in the Temple</h4>
+            <div class="mtr-eb-price">Kindle $4.99</div>
+          </a>
+          <a class="mtr-eb" href="https://www.amazon.com/dp/B0HV3KG4H1" target="_blank" rel="noopener">
+            <div class="mtr-eb-cov"><img src="jugi-bugi-goes-outside-cover.jpg" alt="Jugi Bugi Goes Outside cover" loading="lazy"></div>
+            <h4>Jugi Bugi Goes Outside</h4>
+            <div class="mtr-eb-price">Kindle eBook</div>
+          </a>
+          <a class="mtr-eb" href="https://www.amazon.com/dp/B0HN6LLWZ5" target="_blank" rel="noopener">
+            <div class="mtr-eb-cov"><img src="enter-earth-book-one-cover-kdp.jpg" alt="Enter Earth, Book One cover" loading="lazy"></div>
+            <h4>Enter Earth, Book One</h4>
+            <div class="mtr-eb-price">Kindle eBook</div>
+          </a>
+          <a class="mtr-eb" href="the-quiet-creep.html">
+            <div class="mtr-eb-cov"><img src="the-quiet-creep-cover.jpg" alt="The Quiet Creep cover" loading="lazy"></div>
+            <h4>The Quiet Creep</h4>
+            <div class="mtr-eb-price">Kindle eBook</div>
+          </a>
+          <a class="mtr-eb" href="the-manchurian-voter.html">
+            <div class="mtr-eb-cov"><img src="manchurian-voter-cover.jpg" alt="The Manchurian Voter cover" loading="lazy"></div>
+            <h4>The Manchurian Voter</h4>
+            <div class="mtr-eb-price">Kindle eBook</div>
+          </a>
+      </div>
+    </div>
     <div class="mtr-journal" id="out-now">
       <div class="mtr-journal-hd"><h2>Out Now, Gifts All Season</h2></div>
-      <h3>Seven great books for the holidays</h3>
+      <h3>Great books for the holidays and the new year</h3>
       <div class="mtr-out-grid">
         <a class="mtr-soon2" href="the-innkeepers-kid.html">
           <div class="mtr-cov"><img src="the-innkeepers-kid-cover.jpg?v=3" alt="The Innkeeper&#x27;s Kid cover" loading="lazy"></div>
           <h3>The Innkeeper&#x27;s Kid</h3>
           <p>New! A first-person Advent adventure from the stable, for families and Sunday schools.</p>
           <div class="mtr-when">Kindle $4.99 &middot; Paperback $12.99</div>
+        </a>
+        <a class="mtr-soon2" href="the-boy-in-the-temple.html">
+          <div class="mtr-cov"><img src="the-boy-in-the-temple-cover.jpg" alt="The Boy in the Temple cover" loading="lazy"></div>
+          <h3>The Boy in the Temple</h3>
+          <p>New! The Little Witnesses, Book Two: Luke 2 told by the lamp-keeper's boy, with a family reading guide.</p>
+          <div class="mtr-when">Kindle $4.99 &middot; Paperback $10.99</div>
+        </a>
+        <a class="mtr-soon2" href="2027-vision-board-clip-art-book.html">
+          <div class="mtr-cov"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="2027 Vision Board Clip Art Book cover" loading="lazy"></div>
+          <h3>2027 Vision Board Clip Art Book</h3>
+          <p>New! 350+ pictures and sayings to cut out for your 2027 goals.</p>
+          <div class="mtr-when">Paperback $17.99</div>
+        </a>
+        <a class="mtr-soon2" href="good-better-best-2027-planner.html#mtr-editions">
+          <div class="mtr-cov"><img src="good-better-best-2027-planner-good-cover.jpg" alt="Good, Better, Best 2027 Planner: Good cover" loading="lazy"></div>
+          <h3>Good, Better, Best 2027 Planner: Good</h3>
+          <p>New! Small enough to carry everywhere: monthly packs plus a week on one page.</p>
+          <div class="mtr-when">Paperback $11.99</div>
+        </a>
+        <a class="mtr-soon2" href="good-better-best-2027-planner.html#mtr-editions">
+          <div class="mtr-cov"><img src="good-better-best-2027-planner-better-cover.jpg" alt="Good, Better, Best 2027 Planner: Better cover" loading="lazy"></div>
+          <h3>Good, Better, Best 2027 Planner: Better</h3>
+          <p>New! Room to write: a week on two pages, monthly calendars and a habit tracker.</p>
+          <div class="mtr-when">Paperback $19.99</div>
+        </a>
+        <a class="mtr-soon2" href="good-better-best-2027-planner.html#mtr-editions">
+          <div class="mtr-cov"><img src="good-better-best-2027-planner-best-cover.jpg" alt="Good, Better, Best 2027 Planner: Best cover" loading="lazy"></div>
+          <h3>Good, Better, Best 2027 Planner: Best</h3>
+          <p>New! A full page for every day of 2027, with a time-blocked schedule.</p>
+          <div class="mtr-when">Hardcover $59.99</div>
+        </a>
+        <a class="mtr-soon2" href="discovery-of-the-multiverse-coloring-book.html">
+          <div class="mtr-cov"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="Discovery of the Multiverse coloring book cover" loading="lazy"></div>
+          <h3>Discovery of the Multiverse</h3>
+          <p>A 40-design quantum physics coloring book.</p>
+          <div class="mtr-when">Paperback $12.99</div>
         </a>
         <a class="mtr-soon2" href="jugi-bugi-goes-outside.html">
           <div class="mtr-cov"><img src="jugi-bugi-goes-outside-cover.jpg" alt="Jugi Bugi Goes Outside picture book cover" loading="lazy"></div>
@@ -795,22 +884,10 @@
           <p>New! 25 Christmas pictures to color from the story, for ages 3 to 8.</p>
           <div class="mtr-when">Paperback $9.99</div>
         </a>
-        <a class="mtr-soon2" href="2027-vision-board-clip-art-book.html">
-          <div class="mtr-cov"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="2027 Vision Board Clip Art Book cover" loading="lazy"></div>
-          <h3>2027 Vision Board Clip Art Book</h3>
-          <p>New! 350+ pictures and sayings to cut out for your 2027 goals.</p>
-          <div class="mtr-when">Paperback $17.99</div>
-        </a>
         <a class="mtr-soon2" href="tinky-binky.html">
           <div class="mtr-cov"><img src="tinky-binky-coloring-book-cover.jpg" alt="The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi coloring book cover" loading="lazy"></div>
           <h3>The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi</h3>
           <p>Three cats, one busy house. A 50-page coloring book for kids and adults.</p>
-          <div class="mtr-when">Paperback $12.99</div>
-        </a>
-        <a class="mtr-soon2" href="discovery-of-the-multiverse-coloring-book.html">
-          <div class="mtr-cov"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="Discovery of the Multiverse coloring book cover" loading="lazy"></div>
-          <h3>Discovery of the Multiverse</h3>
-          <p>A 40-design quantum physics coloring book.</p>
           <div class="mtr-when">Paperback $12.99</div>
         </a>
         <a class="mtr-soon2" href="so-fresh.html">
@@ -820,7 +897,8 @@
           <div class="mtr-when">Paperback $12.99</div>
         </a>
       </div>
-      <div class="mtr-buy-row" style="margin-top:16px"><button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/out-now.html" data-share-text="Out now: seven great books for the holidays from Ma&#x27;Moo Worldwide Publications" data-share-title="Share these books">Share</button></div>
+      <div class="mtr-buy-row" style="margin-top:16px"><button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/out-now.html" data-share-text="Out now: great books for the holidays and the new year from Ma&#x27;Moo Worldwide Publications" data-share-title="Share these books">Share</button></div>
+    </div>
     </div>
     <div class="mtr-soon-col">
       <h2>Coming Soon</h2>
