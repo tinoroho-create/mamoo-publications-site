@@ -574,10 +574,10 @@
   .mtr-wp-for{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#E7C387;}
   .mtr-wp-card h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.2rem;margin:0;color:#fff;}
   .mtr-wp-card p{margin:0;font-size:.95rem;color:#DCD5C4;}
-  .mtr-wp-thumbs{display:flex;gap:8px;margin-bottom:4px;}
-  .mtr-wp-thumbs img{width:calc(25% - 6px);aspect-ratio:3/4;object-fit:cover;border-radius:3px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.35);}
-  .mtr-wp-thumbs.two img{width:calc(50% - 4px);max-width:120px;aspect-ratio:2/3;}
-  .mtr-wp-thumbs.one img{width:46%;max-width:120px;aspect-ratio:2/3;}
+  .mtr-wp-thumbs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:4px;}
+  .mtr-wp-thumbs img{width:calc(50% - 5px);aspect-ratio:1/1;object-fit:contain;border-radius:3px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.35);}
+  .mtr-wp-thumbs.two img{width:calc(50% - 4px);max-width:120px;aspect-ratio:2/3;object-fit:cover;}
+  .mtr-wp-thumbs.one img{width:46%;max-width:120px;aspect-ratio:2/3;object-fit:cover;}
   .mtr-wp-plate{width:46%;max-width:120px;aspect-ratio:2/3;border:1px solid #E7C387;border-radius:3px;background:radial-gradient(circle at 50% 30%,#5a3d1c,#1e140a);color:#F6E7C8;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;padding:8px;margin-bottom:4px;box-shadow:0 6px 16px rgba(0,0,0,.35);}
   .mtr-wp-plate span{font-family:"IBM Plex Mono",monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:#E7C387;}
   .mtr-wp-plate strong{font-family:"Fraunces",Georgia,serif;font-size:.95rem;line-height:1.15;}
@@ -690,6 +690,11 @@
   .mtr-pick-go[disabled]{opacity:.45;cursor:not-allowed;}
   .mtr-pick-note{font-size:.88rem;opacity:.75;margin-top:10px;max-width:62ch;}
   .mtr-pick-amz{cursor:default;}
+  .mtr-pick-ebooks{background:#F3F7FB;border:1px solid var(--mtr-line);border-top:4px solid #E0B866;border-radius:6px;padding:20px 20px 10px;margin:0 0 30px;}
+  .mtr-pick-ebooks h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.35rem;margin:0 0 4px;}
+  .mtr-pick-ebooks>p{margin:0 0 14px;}
+  .mtr-pick-ebooks .mtr-pick-grid{grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));}
+  .mtr-pick-ebooks .mtr-pick-item{background:#fff;}
   .mtr-pick-amz span{flex:1;}
   .mtr-pick-amz .mtr-free{flex:none;font-size:.72rem;padding:6px 10px;}
   .mtr-pick-thumb{display:block;flex:none;line-height:0;border-radius:2px;outline-offset:2px;}
@@ -937,6 +942,20 @@
   <div class="mtr-section-head">
     <div class="mtr-eyebrow">Shop several at once</div>
     <h2 id="mtr-pick-heading">Pick your books</h2>
+  </div>
+  <div class="mtr-pick-ebooks" id="pick-your-ebooks">
+    <h3>Ebooks</h3>
+    <p>Start reading in minutes on a Kindle or the free Kindle app for phone, tablet and computer.</p>
+    <div class="mtr-pick-grid">
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-innkeepers-kid.html" title="See the book page"><img src="the-innkeepers-kid-cover.jpg?v=3" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Innkeeper&#x27;s Kid</strong><em>Advent story · $4.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HWGCDKLV" target="_blank" rel="noopener" aria-label="Buy The Innkeeper&#x27;s Kid on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-boy-in-the-temple.html" title="See the book page"><img src="the-boy-in-the-temple-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Boy in the Temple</strong><em>Little Witnesses Book Two · $4.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HWYZ1FLH" target="_blank" rel="noopener" aria-label="Buy The Boy in the Temple on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="jugi-bugis-first-holiday.html" title="See the book page"><img src="jugi-bugis-first-holiday-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>Jugi Bugi&#x27;s First Holiday</strong><em>Picture book · $4.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HSSWLJVS" target="_blank" rel="noopener" aria-label="Buy Jugi Bugi&#x27;s First Holiday on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="jugi-bugi-goes-outside.html" title="See the book page"><img src="jugi-bugi-goes-outside-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>Jugi Bugi Goes Outside</strong><em>Picture book · $4.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HV3KG4H1" target="_blank" rel="noopener" aria-label="Buy Jugi Bugi Goes Outside on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="wellness.html" title="See the book page"><img src="the-2027-gift-handbook-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The 2027 Gift Handbook</strong><em>Gift guide · $6.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HX9T81MP" target="_blank" rel="noopener" aria-label="Buy The 2027 Gift Handbook on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-quiet-creep.html" title="See the book page"><img src="the-quiet-creep-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Quiet Creep</strong><em>Self-help · $12.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HJTHJZFD" target="_blank" rel="noopener" aria-label="Buy The Quiet Creep on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-manchurian-voter.html" title="See the book page"><img src="manchurian-voter-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Manchurian Voter</strong><em>Self-help · $8.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HJXT6XZ3" target="_blank" rel="noopener" aria-label="Buy The Manchurian Voter on Kindle">Buy on Kindle</a></div>
+      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="enter-earth.html" title="See the book page"><img src="enter-earth-book-one-cover-kdp.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>Enter Earth, Book One</strong><em>Novel · $9.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HN6LLWZ5" target="_blank" rel="noopener" aria-label="Buy Enter Earth, Book One on Kindle">Buy on Kindle</a></div>
+    </div>
   </div>
   <p>Tick the books you want and check out with all of them at once on Lulu, our print partner.</p>
   <form class="mtr-pick" id="mtr-pick-form" onsubmit="return false">
