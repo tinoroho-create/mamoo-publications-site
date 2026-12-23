@@ -689,6 +689,7 @@
   .mtr-pick-item em{font-style:normal;font-size:.8rem;opacity:.7;margin-top:2px;}
   .mtr-pick-go[disabled]{opacity:.45;cursor:not-allowed;}
   .mtr-pick-note{font-size:.88rem;opacity:.75;margin-top:10px;max-width:62ch;}
+  .mtr-pick-limit{font-weight:600;font-size:.92rem;margin:12px 0 0;max-width:62ch;}
   .mtr-pick-amz{cursor:default;}
   .mtr-pick-ebooks,.mtr-pick-print{background:#F3F7FB;border:1px solid var(--mtr-line);border-top:4px solid #E0B866;border-radius:6px;padding:20px 20px 10px;margin:0 0 30px;}
   .mtr-pick-ebooks h3,.mtr-pick-print h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.35rem;margin:0 0 4px;}
@@ -983,7 +984,7 @@
       <label class="mtr-pick-item"><input type="checkbox" value="55cff6ab-a748-460e-b2ad-32ca25aa0773"><a class="mtr-pick-thumb" href="so-fresh.html" title="See the book page"><img src="so-fresh-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>So Fresh</strong><em>Coloring book · $12.99</em></span></label>
       <label class="mtr-pick-item"><input type="checkbox" value="1423ef47-8b4a-4cf9-89ad-6d5df07c6dd5"><a class="mtr-pick-thumb" href="discovery-of-the-multiverse-coloring-book.html" title="See the book page"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>Discovery of the Multiverse</strong><em>Coloring book · $12.99</em></span></label>
       <label class="mtr-pick-item"><input type="checkbox" value="6b819366-8085-4c3e-b233-a2270dfb0843"><a class="mtr-pick-thumb" href="2027-vision-board-clip-art-book.html" title="See the book page"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>2027 Vision Board Clip Art Book</strong><em>Activity book · $17.99</em></span></label>
-      <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="wellness.html" title="See the book page"><img src="the-2027-gift-handbook-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The 2027 Gift Handbook</strong><em>Gift guide · $9.99</em></span><a class="mtr-free" href="https://www.lulu.com/shop/worldwide-wellness-and-mamoo-t-redman/the-2027-gift-handbook/paperback/product-84gd598.html" target="_blank" rel="noopener" aria-label="The 2027 Gift Handbook paperback on Lulu">On Lulu</a></div>
+      <label class="mtr-pick-item"><input type="checkbox" value="80766149-e9a0-438a-8f80-74a464581559"><a class="mtr-pick-thumb" href="wellness.html" title="See the book page"><img src="the-2027-gift-handbook-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The 2027 Gift Handbook</strong><em>Gift guide · $9.99</em></span></label>
       <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="good-better-best-2027-planner.html" title="See the book page"><img src="good-better-best-2027-planner-best-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>Good, Better, Best 2027 Planner: Best</strong><em>Daily hardcover · $35.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HWZB91JZ" target="_blank" rel="noopener" aria-label="Good, Better, Best 2027 Planner: Best, Amazon only">Amazon Only</a></div>
       <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-quiet-creep.html" title="See the book page"><img src="the-quiet-creep-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Quiet Creep</strong><em>Self-help · $14.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HJTBHJ58" target="_blank" rel="noopener" aria-label="The Quiet Creep paperback, Amazon only">Amazon Only</a></div>
       <div class="mtr-pick-item mtr-pick-amz"><a class="mtr-pick-thumb" href="the-manchurian-voter.html" title="See the book page"><img src="manchurian-voter-cover.jpg" alt="" width="48" height="64" loading="lazy"></a><span><strong>The Manchurian Voter</strong><em>Self-help · $15.99</em></span><a class="mtr-free" href="https://www.amazon.com/dp/B0HJY655BC" target="_blank" rel="noopener" aria-label="The Manchurian Voter paperback, Amazon only">Amazon Only</a></div>
@@ -994,6 +995,7 @@
       <button type="button" class="mtr-free" id="mtr-pick-all">Select all</button>
       <a class="mtr-free" href="https://www.amazon.com/stores/Worldwide-Coloration/author/B0HVSXYF2Y" target="_blank" rel="noopener">Coloration books on Amazon <span class="mtr-arrow">&rarr;</span></a><a class="mtr-free" href="https://www.amazon.com/author/mamootredman" target="_blank" rel="noopener">Ma'Moo T. Books On Amazon <span class="mtr-arrow">&rarr;</span></a>
     </div>
+    <p class="mtr-pick-limit" id="mtr-pick-limit" role="status" hidden></p>
     <p class="mtr-pick-note">Paperbacks, printed and shipped by Lulu. Prices are before shipping and tax. Prefer Amazon? Use Coloration books on Amazon, Ma'Moo T. Books On Amazon, or the Amazon Only button on a book.</p>
   </form>
 </section>
@@ -1003,19 +1005,22 @@
   var go=document.getElementById('mtr-pick-go'), all=document.getElementById('mtr-pick-all');
   var boxes=form.querySelectorAll('input[type=checkbox]');
   function picked(){return Array.prototype.filter.call(boxes,function(b){return b.checked;});}
-  function update(){var n=picked().length; go.disabled=!n; go.firstChild.nodeValue=n?'Check out '+n+(n>1?' books':' book')+' on Lulu ':'Check out selected on Lulu ';}
+  var MAX=10, limit=document.getElementById('mtr-pick-limit');
+  function update(){var n=picked().length; go.disabled=!n; go.firstChild.nodeValue=n>MAX?'Check out first '+MAX+' on Lulu ':n?'Check out '+n+(n>1?' books':' book')+' on Lulu ':'Check out selected on Lulu '; all.textContent=n===boxes.length?'Clear all':'Select all'; if(n>MAX) limit.textContent='Lulu takes up to '+MAX+' different books per order. We will open the first '+MAX+', then leave the other '+(n-MAX)+' ticked here for a second order.'; else if(!n) limit.textContent=''; limit.hidden=!limit.textContent;}
   var KEY='mtrPick';
   function save(){try{sessionStorage.setItem(KEY,JSON.stringify(picked().map(function(b){return b.value;})));}catch(e){}}
   try{var saved=JSON.parse(sessionStorage.getItem(KEY)||'[]'); boxes.forEach(function(b){if(saved.indexOf(b.value)>-1) b.checked=true;});}catch(e){}
   update();
-  form.addEventListener('change',function(){update();save();});
+  form.addEventListener('change',function(){limit.textContent='';update();save();});
   form.querySelectorAll('.mtr-pick-thumb').forEach(function(a){a.addEventListener('click',function(){var b=a.parentNode.querySelector('input[type=checkbox]'); if(b){b.checked=true; update(); save();}});});
   window.addEventListener('pageshow',update);
-  all.addEventListener('click',function(){var on=picked().length<boxes.length; boxes.forEach(function(b){b.checked=on;}); all.textContent=on?'Clear all':'Select all'; update(); save();});
+  all.addEventListener('click',function(){var on=picked().length<boxes.length; boxes.forEach(function(b){b.checked=on;}); limit.textContent=''; update(); save();});
   go.addEventListener('click',function(){
     var p=picked(); if(!p.length) return;
-    var q=p.map(function(b){return 'items='+encodeURIComponent(b.value);}).join('&');
+    var batch=p.slice(0,MAX), rest=p.length-batch.length;
+    var q=batch.map(function(b){return 'items='+encodeURIComponent(b.value);}).join('&');
     window.open('https://svc.lulu.com/?'+q,'_blank','noopener');
+    if(rest){batch.forEach(function(b){b.checked=false;}); limit.textContent='Your first '+MAX+' books opened in a new tab. '+(rest>1?'The other '+rest+' are':'The last one is')+' still ticked here for a second order.'; update(); save();}
   });
 })();
 </script>
