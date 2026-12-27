@@ -635,6 +635,7 @@
   }
 </style>
 <style id="mwp-dark-header">.mtr-brand-row{background:linear-gradient(rgba(11,31,58,.68),rgba(11,31,58,.68)),#0B1F3A url("hero-bookstore.jpg") center 18%/cover no-repeat!important}.mtr-brand,.mtr-brand-word{color:#FFFFFF!important}.mtr-brand-word em{color:#D2A45C!important}</style>
+<style id="mtr-disc-css">.mtr-buy-row{align-items:flex-start}.mtr-disc{display:block;font-family:"Source Sans 3",system-ui,sans-serif;font-size:.8rem;line-height:1.3;letter-spacing:0;text-transform:none;color:#3D4F66;margin:0}.mtr-disc-wrap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:5px;max-width:100%}.mtr-disc-wrap .mtr-disc{width:0;min-width:100%;text-wrap:balance}p.mtr-disc{margin:0 0 16px}.mtr-ebooks p.mtr-disc{color:#d8e2ee;margin:-8px 0 16px}.mtr-pick-amz{flex-wrap:wrap}.mtr-pick-amz>.mtr-disc{flex-basis:100%;margin-top:-4px}.pk-facts+p.mtr-disc{margin:10px 0 0}.mtr-disc-foot{flex-basis:100%;margin:10px 0 0;font-size:.88rem;line-height:1.5;color:#3D4F66}</style>
 </head>
 <body>
 
@@ -727,7 +728,7 @@
       <p class="mtr-pitch" style="font-size:.8rem;color:var(--mtr-ink-soft)">Unofficial, non-commercial fan-fiction. Not affiliated with or endorsed by Lucasfilm or Disney.</p>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="cassian-a-star-wars-story.html">Read Free <span class="mtr-arrow">→</span></a>
-        <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/cassian-a-star-wars-story.html" data-share-text="Read Cassian, A Star Wars Story, free fan-fiction from Ma&#x27;Moo T. Redman" data-share-title="Share this story">Share</button>
+        <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/cassian-a-star-wars-story.html" data-share-img="https://mamoopublications.com/cassian-cover.jpg" data-share-text="Read Cassian, A Star Wars Story, free fan-fiction from Ma&#x27;Moo T. Redman" data-share-title="Share this story">Share</button>
       </div>
     </article>
     <article class="mtr-book">
@@ -744,7 +745,7 @@
       <p class="mtr-pitch" style="font-size:.8rem;color:var(--mtr-ink-soft)">Unofficial, non-commercial fan-fiction. Not affiliated with or endorsed by Lucasfilm or Disney.</p>
       <div class="mtr-buy-row">
         <a class="mtr-buy mtr-book-c" href="third-sister-r7k2q.html">Read Free <span class="mtr-arrow">→</span></a>
-        <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/third-sister-r7k2q.html" data-share-text="Read Third Sister, A Star Wars Story, free fan-fiction from Ma&#x27;Moo T. Redman" data-share-title="Share this story">Share</button>
+        <button type="button" class="mtr-free mtr-share-btn" data-share-url="https://mamoopublications.com/third-sister-r7k2q.html" data-share-img="https://mamoopublications.com/third-sister-r7k2q-cover.jpg" data-share-text="Read Third Sister, A Star Wars Story, free fan-fiction from Ma&#x27;Moo T. Redman" data-share-title="Share this story">Share</button>
       </div>
     </article>
   </div>
@@ -754,6 +755,7 @@
 <footer class="mtr-footer">
   <span class="mtr-domain">mamoopublications.com</span>
   <span><a href="press.html" style="display:inline-block;padding:10px 0">Press kit</a> · Press &amp; rights inquiries: <button class="mtr-copy-email" id="mtrCopyEmailBtn" type="button">hello@mamoopublications.com</button></span>
+  <p class="mtr-disc-foot">As an Amazon Associate I earn from qualifying purchases. If you buy through an Amazon link on this site, Ma'Moo Worldwide Publications may earn a small commission, at no extra cost to you.</p>
 </footer>
 
 <script>
@@ -788,102 +790,7 @@
   })();
 </script>
 
-<script>
-(function () {
-  document.querySelectorAll('.mtr-share-btn').forEach(function (btn) {
-
-  var url  = btn.getAttribute('data-share-url');
-  var text = btn.getAttribute('data-share-text');
-  var goodreads = btn.getAttribute('data-goodreads');
-
-  // Build the modal once, appended to <body>
-  var overlay = document.createElement('div');
-  overlay.className = 'mtr-share-overlay';
-  overlay.setAttribute('role', 'dialog');
-  overlay.setAttribute('aria-modal', 'true');
-  overlay.setAttribute('aria-labelledby', 'mtr-share-title');
-  overlay.innerHTML =
-    '<div class="mtr-share-panel">' +
-      '<div class="mtr-share-head">' +
-        '<h2 class="mtr-share-title" id="mtr-share-title">' + (btn.getAttribute('data-share-title') || 'Share this book') + '</h2>' +
-        '<button type="button" class="mtr-share-close" aria-label="Close">&times;</button>' +
-      '</div>' +
-      '<div class="mtr-share-grid">' +
-        '<a class="mtr-free" data-net="facebook" target="_blank" rel="noopener">Facebook</a>' +
-        '<a class="mtr-free" data-net="x" target="_blank" rel="noopener">X</a>' +
-        '<a class="mtr-free" data-net="threads" target="_blank" rel="noopener">Threads</a>' +
-        '<a class="mtr-free" data-net="bluesky" target="_blank" rel="noopener">Bluesky</a>' +
-        '<a class="mtr-free" data-net="instagram" target="_blank" rel="noopener">Instagram</a>' +
-        '<a class="mtr-free" data-net="tiktok" target="_blank" rel="noopener">TikTok</a>' +
-        '<a class="mtr-free" data-net="goodreads" target="_blank" rel="noopener" hidden>Goodreads</a>' +
-        '<button type="button" class="mtr-free mtr-copy">Copy link</button>' +
-      '</div>' +
-      '<p class="mtr-share-note">Instagram and TikTok don’t accept pre-filled links. Copy the link and paste it into your post, story, or bio.</p>' +
-      '<p class="mtr-share-status" aria-live="polite"></p>' +
-    '</div>';
-  document.body.appendChild(overlay);
-
-  var status = overlay.querySelector('.mtr-share-status');
-  var msg = encodeURIComponent(text + ' ' + url);
-  var enc = encodeURIComponent(url);
-  var encText = encodeURIComponent(text);
-
-  var links = {
-    facebook:  'https://www.facebook.com/sharer/sharer.php?u=' + enc,
-    x:         'https://twitter.com/intent/tweet?text=' + encText + '&url=' + enc,
-    threads:   'https://www.threads.net/intent/post?text=' + msg,
-    bluesky:   'https://bsky.app/intent/compose?text=' + msg,
-    instagram: 'https://www.instagram.com/',
-    tiktok:    'https://www.tiktok.com/',
-    goodreads: goodreads || ''
-  };
-
-  Object.keys(links).forEach(function (net) {
-    var a = overlay.querySelector('[data-net="' + net + '"]');
-    if (!a) return;
-    if (net === 'goodreads') {
-      if (links.goodreads) { a.href = links.goodreads; a.hidden = false; }
-    } else {
-      a.href = links[net];
-    }
-  });
-
-  function open() {
-    overlay.classList.add('is-open');
-    status.textContent = '';
-    overlay.querySelector('.mtr-share-close').focus();
-  }
-  function close() {
-    overlay.classList.remove('is-open');
-    btn.focus();
-  }
-
-  btn.addEventListener('click', open);
-  overlay.querySelector('.mtr-share-close').addEventListener('click', close);
-  overlay.addEventListener('click', function (e) {
-    if (e.target === overlay) close();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && overlay.classList.contains('is-open')) close();
-  });
-
-  overlay.querySelector('.mtr-copy').addEventListener('click', function () {
-    var done = function () { status.textContent = 'Link copied.'; };
-    var fail = function () { status.textContent = 'Could not copy. Link: ' + url; };
-    try {
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(url).then(done, fail);
-      } else {
-        var ta = document.createElement('textarea');
-        ta.value = url; document.body.appendChild(ta); ta.select();
-        var ok = document.execCommand('copy'); ta.remove();
-        ok ? done() : fail();
-      }
-    } catch (err) { fail(); }
-  });
-});
-})();
-</script>
+<script src="/share.js?v=1" defer></script>
 <script data-goatcounter="https://mamoopublications.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
