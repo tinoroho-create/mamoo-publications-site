@@ -474,22 +474,23 @@
   .mtr-hero2 ul{list-style:none;padding:0;margin:20px 0 0;font-size:1.05rem;line-height:1.9;max-width:30em}
   .mtr-hero2 li a{color:#E7C387;text-decoration:none}.mtr-hero2 li a:hover{text-decoration:underline}
   .mtr-car{margin:0;max-width:none}
-  .mtr-car-stage{position:relative;z-index:2;height:calc(var(--bw) * 1.5 + 74px);--bw:clamp(150px,18vw,240px);--gap:22px;overflow:hidden}
+  .mtr-car-stage{position:relative;z-index:2;height:calc(var(--bw) * 1.5 + 176px);--bw:clamp(150px,18vw,240px);--gap:22px;overflow:hidden}
   .mtr-car-item{position:absolute;left:50%;top:0;width:var(--bw);transition:transform .7s ease,opacity .7s ease;opacity:0;pointer-events:none;text-decoration:none;text-align:center}
   .mtr-car-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:0 14px 30px rgba(0,0,0,.55)}
   .mtr-car-item[data-pos="0"]{transform:translateX(calc(-100% - var(--gap)));opacity:1;z-index:5;pointer-events:auto}
   .mtr-car-item[data-pos="1"]{transform:translateX(var(--gap));opacity:1;z-index:5;pointer-events:auto}
   .mtr-car-item[data-pos="-1"],.mtr-car-item[data-pos="-2"],.mtr-car-item[data-pos="x"]{transform:translateX(calc(-200% - var(--gap) * 4));opacity:0}
   .mtr-car-item[data-pos="2"]{transform:translateX(calc(100% + var(--gap) * 4));opacity:0}
-  .mtr-car-t{display:block;margin-top:12px;color:#E7C387;font-family:"Fraunces",Georgia,serif;font-size:1.05rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .mtr-car-m{display:block;color:#c9d1df;font-size:.85rem;margin-top:3px}
+  .mtr-car-t{display:block;margin-top:12px;color:#E7C387;font-family:"Fraunces",Georgia,serif;font-size:1.05rem;line-height:1.2}
+  .mtr-car-m{display:block;color:#fff;font-weight:600;font-size:.85rem;margin-top:3px}
+  .mtr-car-d{display:block;color:#c9d1df;font-size:.85rem;line-height:1.4;margin-top:5px}
   .mtr-car-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
   .mtr-car-cap a{color:#E7C387;text-decoration:none;font-family:"Fraunces",Georgia,serif;font-size:1.15rem;display:block}
   .mtr-car-cap span{color:#c9d1df;font-size:.9rem}
   .mtr-car-dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
   .mtr-car-dots button{width:9px;height:9px;border-radius:50%;border:1px solid #E7C387;background:transparent;padding:0;cursor:pointer}
   .mtr-car-dots button[aria-current="true"]{background:#E7C387}
-  @media (max-width:760px){.mtr-hero2-inner{grid-template-columns:1fr;grid-template-areas:"head" "car" "tag" "btn";grid-template-rows:auto;text-align:center;padding:30px 16px 40px}.mtr-hero2 h2{margin:0 0 18px}.mtr-hero2-tag{margin:18px auto 0}.mtr-hero2-btn{justify-self:center}.mtr-car-stage{--bw:min(150px,40vw);--gap:12px}.mtr-car-t{font-size:.95rem}}
+  @media (max-width:760px){.mtr-hero2-inner{grid-template-columns:1fr;grid-template-areas:"head" "car" "tag" "btn";grid-template-rows:auto;text-align:center;padding:30px 16px 40px}.mtr-hero2 h2{margin:0 0 18px}.mtr-hero2-tag{margin:18px auto 0}.mtr-hero2-btn{justify-self:center}.mtr-car-stage{--bw:min(150px,40vw);--gap:12px;height:calc(var(--bw) * 1.5 + 200px)}.mtr-car-t{font-size:.95rem}}
   @media (prefers-reduced-motion:reduce){.mtr-car-item{transition:none}}
   .mtr-hero2-btn{display:inline-block;margin-top:24px;background:#E7C387;color:#0B1F3A;font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:12px 18px;text-decoration:none}
   .mtr-hero2-tag{color:#DCD5C4;max-width:26em;margin:20px 0 0;font-size:1.1rem}
@@ -600,9 +601,9 @@
   .mtr-wp a{color:#E7C387;}
   .mtr-hero2-btn2{display:inline-block;margin:12px 0 0 0;color:#E7C387;font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:11px 17px;text-decoration:none;border:1px solid #E7C387}
   .mtr-hero2-btn2:hover{background:rgba(231,195,135,.12)}
-  .mtr-hero2-btns{grid-area:btn;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-self:start}
+  .mtr-hero2-btns{grid-area:btn;display:flex;flex-direction:column;gap:12px;align-items:flex-start;justify-self:start}
   .mtr-hero2-btns .mtr-hero2-btn,.mtr-hero2-btns .mtr-hero2-btn2{margin-top:24px}
-  @media (max-width:760px){.mtr-hero2-btns{justify-self:center;justify-content:center}}
+  @media (max-width:760px){.mtr-hero2-btns{justify-self:center;align-items:center}.mtr-hero2-btns .mtr-hero2-btn{align-self:center}}
 </style>
 <style>
   .mtr-share-btn{cursor:pointer;border:1px solid var(--mtr-line);background:transparent;}
@@ -751,28 +752,22 @@
 <header class="mtr-hero2">
   <h1 class="mtr-visually-hidden">Ma'Moo Worldwide Publications</h1>
   <div class="mtr-hero2-inner">
-    <h2><span class="g">New</span><span class="bar">|</span>Releases</h2>
-    <div class="mtr-car" aria-roledescription="carousel" aria-label="Published books">
+    <h2><span class="g">New</span><span class="bar">|</span>For&nbsp;2027</h2>
+    <div class="mtr-car" aria-roledescription="carousel" aria-label="New for 2027">
       <div class="mtr-car-stage">
-        <a class="mtr-car-item" href="the-boy-in-the-temple.html" data-title="The Boy in the Temple" data-meta="Little Witnesses Book Two"><img src="the-boy-in-the-temple-cover.jpg" alt="The Boy in the Temple" loading="eager"></a>
-        <a class="mtr-car-item" href="the-innkeepers-kid.html" data-title="The Innkeeper&#x27;s Kid" data-meta="Advent story, new Dec 16, 2026"><img src="the-innkeepers-kid-cover.jpg?v=3" alt="The Innkeeper&#x27;s Kid" loading="eager"></a>
-        <a class="mtr-car-item" href="good-better-best-2027-planner.html" data-title="The Good, Better, Best 2027 Planner" data-meta="Wellness planner, new Dec 16, 2026"><img src="good-better-best-2027-planner-best-cover.jpg" alt="The Good, Better, Best 2027 Wellness Planner" loading="eager"></a>
-        <a class="mtr-car-item" href="2027-vision-board-clip-art-book.html" data-title="2027 Vision Board Clip Art Book" data-meta="Vision board book, new Dec 12, 2026"><img src="2027-vision-board-clip-art-book-cover.jpg" alt="2027 Vision Board Clip Art Book" loading="eager"></a>
-        <a class="mtr-car-item" href="jugi-bugi-goes-outside-coloring-book.html" data-title="Jugi Bugi Goes Outside: The Coloring Book" data-meta="Coloring book, new Dec 11, 2026"><img src="jugi-bugi-goes-outside-coloring-book-cover.jpg" alt="Jugi Bugi Goes Outside: The Coloring Book" loading="eager"></a>
-        <a class="mtr-car-item" href="jugi-bugi-goes-outside.html" data-title="Jugi Bugi Goes Outside" data-meta="Picture book"><img src="jugi-bugi-goes-outside-cover.jpg" alt="Jugi Bugi Goes Outside" loading="eager"></a>
-        <a class="mtr-car-item" href="discovery-of-the-multiverse-coloring-book.html" data-title="Discovery of the Multiverse" data-meta="Coloring book, new Nov 26, 2026"><img src="discovery-of-the-multiverse-coloring-book-cover.jpg" alt="Discovery of the Multiverse" loading="eager"></a>
-        <a class="mtr-car-item" href="enter-earth.html" data-title="Enter Earth" data-meta="Novel, Book One"><img src="enter-earth-book-one-cover-kdp.jpg" alt="Enter Earth" loading="eager"></a>
-        <a class="mtr-car-item" href="so-fresh.html" data-title="So Fresh" data-meta="Coloring book"><img src="so-fresh-coloring-book-cover.jpg" alt="So Fresh" loading="eager"></a>
-        <a class="mtr-car-item" href="tinky-binky.html" data-title="The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi" data-meta="Coloring book"><img src="tinky-binky-coloring-book-cover.jpg" alt="The Adventures of Tinky Binky, Choppa Wiwi, and Jugi Bugi" loading="lazy"></a>
-        <a class="mtr-car-item" href="jugi-bugis-first-holiday.html" data-title="Jugi Bugi&#x27;s First Holiday" data-meta="Picture book"><img src="jugi-bugis-first-holiday-cover.jpg" alt="Jugi Bugi&#x27;s First Holiday" loading="lazy"></a>
-        <a class="mtr-car-item" href="the-manchurian-voter.html" data-title="The Manchurian Voter" data-meta="Self-help"><img src="manchurian-voter-cover.jpg" alt="The Manchurian Voter" loading="lazy"></a>
-        <a class="mtr-car-item" href="the-quiet-creep.html" data-title="The Quiet Creep" data-meta="Self-help"><img src="the-quiet-creep-cover.jpg" alt="The Quiet Creep" loading="lazy"></a>
+        <a class="mtr-car-item" href="pre-orders.html#the-girl-who-heard-it-all" data-title="The Girl Who Heard It All" data-meta="January 14, 2027" data-desc="Little Witnesses, Book Three. The Sermon on the Mount, told by Yoshanah, age 12."><img src="the-girl-who-heard-it-all-cover.jpg?v=2" alt="The Girl Who Heard It All" loading="eager"></a>
+        <a class="mtr-car-item" href="pre-orders.html#cinnamon-and-viper" data-title="Cinnamon and Viper" data-meta="January 2027" data-desc="A contemporary romance by Armani Love. Two strangers, one very particular connection."><img src="cinnamon-and-viper-cover.jpg?v=2" alt="Cinnamon and Viper" loading="eager"></a>
+        <a class="mtr-car-item" href="pre-orders.html#the-kid-on-the-hill" data-title="The Kid on the Hill" data-meta="February 18, 2027" data-desc="Little Witnesses, Book Four. Loaves, fishes and open hands, told by Michael, age 11."><img src="the-kid-on-the-hill-cover.jpg?v=2" alt="The Kid on the Hill" loading="eager"></a>
+        <a class="mtr-car-item" href="pre-orders.html#the-secret-sky" data-title="The Secret Sky" data-meta="Coming Soon" data-desc="A novel by A. A. Solomon. One clear morning, the sun goes out and comes back."><img src="the-secret-sky-cover.jpg?v=2" alt="The Secret Sky" loading="eager"></a>
+        <a class="mtr-car-item" href="pre-orders.html#the-fathers-son" data-title="The Father&#x27;s Son" data-meta="March 18, 2027" data-desc="Little Witnesses, Book Five. A first-person witness to a miracle on the Jerusalem road."><img src="the-fathers-son-cover.jpg?v=2" alt="The Father&#x27;s Son" loading="eager"></a>
+        <a class="mtr-car-item" href="the-break.html" data-title="The Break" data-meta="Coming Soon" data-desc="A Same Block Novel, Book One. The music gave him everything. The block took it back."><img src="the-break-cover.jpg" alt="The Break" loading="eager"></a>
+        <a class="mtr-car-item" href="discovery-of-the-multiverse.html" data-title="Discovery of the Multiverse" data-meta="Coming Soon" data-desc="A novel. One step into the beam, and every version of himself is waiting."><img src="discovery-of-the-multiverse-cover.jpg?v=2" alt="Discovery of the Multiverse" loading="eager"></a>
       </div>
-      <p class="mtr-car-cap" aria-live="polite"><a href="discovery-of-the-multiverse-coloring-book.html">Discovery of the Multiverse</a><span>Coloring book, new Nov 26, 2026</span></p>
-      <div class="mtr-car-dots"><button type="button" aria-label="Show book 1"></button><button type="button" aria-label="Show book 2"></button><button type="button" aria-label="Show book 3"></button><button type="button" aria-label="Show book 4"></button><button type="button" aria-label="Show book 5"></button><button type="button" aria-label="Show book 6"></button><button type="button" aria-label="Show book 7"></button><button type="button" aria-label="Show book 8"></button><button type="button" aria-label="Show book 9"></button><button type="button" aria-label="Show book 10"></button><button type="button" aria-label="Show book 11"></button><button type="button" aria-label="Show book 12"></button></div>
+      <p class="mtr-car-cap" aria-live="polite"><a href="pre-orders.html#the-girl-who-heard-it-all">The Girl Who Heard It All</a><span>January 14, 2027</span></p>
+      <div class="mtr-car-dots"><button type="button" aria-label="Show book 1"></button><button type="button" aria-label="Show book 2"></button><button type="button" aria-label="Show book 3"></button><button type="button" aria-label="Show book 4"></button><button type="button" aria-label="Show book 5"></button><button type="button" aria-label="Show book 6"></button><button type="button" aria-label="Show book 7"></button></div>
     </div>
-    <p class="mtr-hero2-tag">Novels, self-help guides, and coloring books. Stories and ideas for every kind of reader.</p>
-    <div class="mtr-hero2-btns"><a class="mtr-hero2-btn" href="#mtr-coloring-heading">Shop all books &rarr;</a><a class="mtr-hero2-btn2" href="freebie-alert.html#newsletter">Get the free Welcome Pack</a></div>
+    <p class="mtr-hero2-tag">Seven new stories on the way, from Ma'Moo T. Redman and two new authors.</p>
+    <div class="mtr-hero2-btns"><a class="mtr-hero2-btn" href="pre-orders.html">See All &rarr;</a><a class="mtr-hero2-btn2" href="freebie-alert.html#newsletter">Get the free Welcome Pack</a></div>
   </div>
 </header>
 
@@ -1342,7 +1337,7 @@
   var car=document.querySelector('.mtr-car'); if(!car) return;
   var items=[].slice.call(car.querySelectorAll('.mtr-car-item')), dots=[].slice.call(car.querySelectorAll('.mtr-car-dots button'));
   var cap=car.querySelector('.mtr-car-cap'), n=items.length, cur=0, timer=null;
-  items.forEach(function(el){var t=document.createElement('span');t.className='mtr-car-t';t.textContent=el.getAttribute('data-title');var m=document.createElement('span');m.className='mtr-car-m';m.textContent=el.getAttribute('data-meta');el.appendChild(t);el.appendChild(m);});
+  items.forEach(function(el){var t=document.createElement('span');t.className='mtr-car-t';t.textContent=el.getAttribute('data-title');var m=document.createElement('span');m.className='mtr-car-m';m.textContent=el.getAttribute('data-meta');el.appendChild(t);el.appendChild(m);var d=document.createElement('span');d.className='mtr-car-d';d.textContent=el.getAttribute('data-desc');el.appendChild(d);});
   function show(k){
     cur=(k+n)%n;
     items.forEach(function(el,i){var d=(i-cur+n)%n; if(d>n/2) d-=n; el.setAttribute('data-pos',Math.abs(d)<=2?d:'x'); el.tabIndex=d===0?0:-1;});
